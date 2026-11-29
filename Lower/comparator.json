@@ -1,6 +1,0 @@
-{
-  "challenge_module": "Lower.Challenge",
-  "solution_module": "Lower.Solution",
-  "theorem_names": ["Erdos757Palomar.nine001_le_sSup"],
-  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
-}

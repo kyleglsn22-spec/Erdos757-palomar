@@ -1,5 +1,5 @@
 name = "erdos757_palomar"
-defaultTargets = ["OPL", "Lower", "Upper"]
+defaultTargets = ["OPL", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false
@@ -15,9 +15,7 @@ name = "OPL"
 globs = ["OPL.+"]
 
 [[lean_lib]]
-name = "Lower"
-globs = ["Lower.+"]
+name = "Challenge"
 
 [[lean_lib]]
-name = "Upper"
-globs = ["Upper.+"]
+name = "Solution"

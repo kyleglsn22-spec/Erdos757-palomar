@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["Erdos757Palomar.nine001_le_sSup", "Erdos757Palomar.sSup_le_five_ninths"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

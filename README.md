@@ -6,12 +6,11 @@ at least five distinct differences contains a Sidon subset of size at least `c |
 constant 5b in T. Tao's optimization-constants table. Before this work the best bounds were
 `9/17 ≤ c ≤ 4/7` (Ma–Tang, arXiv:2602.23282).
 
-This repository contains two Palomar entries:
+This repository is one Palomar entry (`comparator.json`, `formalization.yaml`) with two theorems,
+stated in `Challenge.lean` and proved in `Solution.lean`:
 
-| Entry | Statement | Challenge | Comparator config | Metadata |
-| --- | --- | --- | --- | --- |
-| Lower bound | `9001/17000 ≤ sSup {c \| IsAdmissible c}` | `Lower/Challenge.lean` | `Lower/comparator.json` | `Lower/formalization.yaml` |
-| Upper bound | `sSup {c \| IsAdmissible c} ≤ 5/9` | `Upper/Challenge.lean` | `Upper/comparator.json` | `Upper/formalization.yaml` |
+* `Erdos757Palomar.nine001_le_sSup : 9001/17000 ≤ sSup {c : ℝ | IsAdmissible c}`
+* `Erdos757Palomar.sSup_le_five_ninths : sSup {c : ℝ | IsAdmissible c} ≤ 5/9`
 
 `IsSidon` and `IsAdmissible` are copied verbatim from the statement of the problem in
 [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)

@@ -1,18 +1,13 @@
 module
 
 public import Mathlib
+import OPL.Erdos757.LowerBoundK
+import OPL.Erdos757.FiveNinths
 
 /-!
-# Erdős problem #757: the Sidon constant of (4,5)-sets is at most 5/9
-
-Erdős problem #757 (erdosproblems.com/757) asks for the largest constant `c` such that every
-finite set `A` of reals in which any four elements determine at least five distinct
-differences (a "(4,5)-set") contains a Sidon subset of size at least `c |A|`. This is constant
-5b in T. Tao's optimization-constants table. Gyárfás and Lehel (1995) proved `c ≤ 3/5`, and
-Ma and Tang (arXiv:2602.23282, 2026) proved `c ≤ 4/7`.
-
-The theorem below states `sSup {c | IsAdmissible c} ≤ 5/9`, with the definitions copied
-verbatim from the formal-conjectures statement of the problem.
+Proof of the statements in `Challenge`. The definitions are repeated verbatim; the theorems
+are the ones proved in `OPL.Erdos757.LowerBoundK` and `OPL.Erdos757.FiveNinths` against the formal-conjectures definitions, which unfold to the
+same terms.
 -/
 
 @[expose] public section
@@ -36,9 +31,14 @@ determines at least five distinct positive differences (equivalently `11 ≤ (B 
 def IsAdmissible (c : ℝ) : Prop := ∀ {A : Set ℝ}, A.Finite → (∀ B ⊆ A,
   B.ncard = 4 → 11 ≤ (B - B).ncard) → ∃ S ⊆ A, IsSidon S ∧ c * A.ncard ≤ (S.ncard : ℝ)
 
-/-- **Main theorem.** The Erdős #757 constant is at most `5/9 ≈ 0.5556`
-(previously `4/7 ≈ 0.5714`, Ma–Tang 2026). -/
+theorem nine001_le_sSup : (9001 / 17000 : ℝ) ≤ sSup {c : ℝ | IsAdmissible c} := by
+  have h : {c : ℝ | IsAdmissible c} = {c : ℝ | Erdos757.IsAdmissible c} := rfl
+  rw [h]
+  exact OpenProblemsLab.E757.LowerBoundK.nine001_le_sSup
+
 theorem sSup_le_five_ninths : sSup {c : ℝ | IsAdmissible c} ≤ (5 / 9 : ℝ) := by
-  sorry
+  have h : {c : ℝ | IsAdmissible c} = {c : ℝ | Erdos757.IsAdmissible c} := rfl
+  rw [h]
+  exact OpenProblemsLab.E757.FiveNinths.sSup_le_five_ninths
 
 end Erdos757Palomar
