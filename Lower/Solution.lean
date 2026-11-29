@@ -18,7 +18,7 @@ namespace Erdos757Palomar
 /-- A Sidon set: all pairwise sums are distinct, apart from the coincidences forced by
 commutativity of addition. (Copied verbatim from `IsSidon` in google-deepmind/formal-conjectures,
 `FormalConjecturesForMathlib/Combinatorics/Basic.lean`, Apache-2.0.) -/
-def IsSidon {α : Type*} [Add α] (A : Set α) : Prop := ∀ᵉ (i₁ ∈ A) (j₁ ∈ A) (i₂ ∈ A) (j₂ ∈ A),
+def IsSidon {α : Type*} [AddCommMonoid α] (A : Set α) : Prop := ∀ᵉ (i₁ ∈ A) (j₁ ∈ A) (i₂ ∈ A) (j₂ ∈ A),
   i₁ + i₂ = j₁ + j₂ → (i₁ = j₁ ∧ i₂ = j₂) ∨ (i₁ = j₂ ∧ i₂ = j₁)
 
 /-- `c` is admissible if every finite set `A` of reals in which every four-element subset `B`

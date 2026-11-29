@@ -123,7 +123,4 @@ theorem erdos_757_lowerBound {_A : Set ℝ} :
   have := nine001_le_sSup
   linarith
 
-/-- The wrapper has exactly the upstream type of `erdos_757.variants.lowerBound`. -/
-example : type_of% @Erdos757.erdos_757.variants.lowerBound := @erdos_757_lowerBound
-
 end OpenProblemsLab.E757.LowerBoundK

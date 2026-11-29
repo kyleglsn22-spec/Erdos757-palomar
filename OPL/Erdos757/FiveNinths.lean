@@ -1,6 +1,6 @@
 module
 
-public import FormalConjectures.ErdosProblems.«757»
+public import OPL.Erdos757.Statement
 
 @[expose] public section
 
@@ -1220,7 +1220,7 @@ noncomputable abbrev ι : ℚ →+ ℝ := (Rat.castHom ℝ).toAddMonoidHom
 lemma ι_injective : Function.Injective ι := Rat.cast_injective
 
 /-- The `k`-th set of the family, inside `ℝ`. -/
-def A (k : ℕ) : Set ℝ := ι '' (S k : Set ℚ)
+noncomputable def A (k : ℕ) : Set ℝ := ι '' (S k : Set ℚ)
 
 lemma A_finite (k : ℕ) : (A k).Finite := (S k).finite_toSet.image _
 

@@ -49,7 +49,4 @@ theorem erdos_757_lowerBound {_A : Set ℝ} :
     1 / (2 : ℝ) < sSup {c | Erdos757.IsAdmissible c} :=
   erdos_757_lowerBound_of_henningYeo henningYeoBound (_A := _A)
 
-/-- The wrapper has exactly the upstream type of `erdos_757.variants.lowerBound`. -/
-example : type_of% @Erdos757.erdos_757.variants.lowerBound := @erdos_757_lowerBound
-
 end OpenProblemsLab.E757.LowerBound

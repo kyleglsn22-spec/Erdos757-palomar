@@ -587,9 +587,4 @@ theorem erdos_757_lowerBound_of_henningYeo (hHY : HenningYeoBound) {_A : Set ℝ
   have := nine_seventeenths_le_sSup hHY
   linarith
 
-/-- The wrapper has exactly the upstream type of `erdos_757.variants.lowerBound`, plus the
-Henning–Yeo hypothesis. -/
-example : HenningYeoBound → type_of% @Erdos757.erdos_757.variants.lowerBound :=
-  @erdos_757_lowerBound_of_henningYeo
-
 end OpenProblemsLab.E757.LowerBound

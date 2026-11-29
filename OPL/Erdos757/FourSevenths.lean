@@ -1,6 +1,6 @@
 module
 
-public import FormalConjectures.ErdosProblems.«757»
+public import OPL.Erdos757.Statement
 
 @[expose] public section
 
