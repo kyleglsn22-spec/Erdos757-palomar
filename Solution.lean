@@ -1,12 +1,12 @@
 module
 
 public import Mathlib
-import OPL.Erdos757.LowerBoundK
+import OPL.Erdos757.LowerBoundW
 import OPL.Erdos757.FiveNinths
 
 /-!
 Proof of the statements in `Challenge`. The definitions are repeated verbatim; the theorems
-are the ones proved in `OPL.Erdos757.LowerBoundK` and `OPL.Erdos757.FiveNinths` against the formal-conjectures definitions, which unfold to the
+are the ones proved in `OPL.Erdos757.LowerBoundW` and `OPL.Erdos757.FiveNinths` against the formal-conjectures definitions, which unfold to the
 same terms.
 -/
 
@@ -31,10 +31,10 @@ determines at least five distinct positive differences (equivalently `11 ≤ (B 
 def IsAdmissible (c : ℝ) : Prop := ∀ {A : Set ℝ}, A.Finite → (∀ B ⊆ A,
   B.ncard = 4 → 11 ≤ (B - B).ncard) → ∃ S ⊆ A, IsSidon S ∧ c * A.ncard ≤ (S.ncard : ℝ)
 
-theorem nine001_le_sSup : (9001 / 17000 : ℝ) ≤ sSup {c : ℝ | IsAdmissible c} := by
+theorem seventeen_thirtyseconds_le_sSup : (17 / 32 : ℝ) ≤ sSup {c : ℝ | IsAdmissible c} := by
   have h : {c : ℝ | IsAdmissible c} = {c : ℝ | Erdos757.IsAdmissible c} := rfl
   rw [h]
-  exact OpenProblemsLab.E757.LowerBoundK.nine001_le_sSup
+  exact OpenProblemsLab.E757.LowerBoundW.lb_le_sSup
 
 theorem sSup_le_five_ninths : sSup {c : ℝ | IsAdmissible c} ≤ (5 / 9 : ℝ) := by
   have h : {c : ℝ | IsAdmissible c} = {c : ℝ | Erdos757.IsAdmissible c} := rfl
