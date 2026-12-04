@@ -75,7 +75,7 @@ sources:
   type: web discussion
   relationship: background
 related_formalizations:
-- id: https://github.com/kyleglsn22-spec/open-problems-lab/tree/83a444058b85a7d4d050e49a0946ce5313e2a298
+- id: https://github.com/kyleglsn22-spec/open-problems-lab/tree/fa83df50c70527883b79cb21c61b21b937702fdb
   relationship: other
   note: The development of record (Lab/Erdos757/LowerBoundW.lean, Lab/HenningYeoW/, Lab/Erdos757/FiveNinths.lean),
     built against formal-conjectures on Lean v4.33.1. This repository is a self-contained port of the

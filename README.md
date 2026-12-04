@@ -34,7 +34,7 @@ Only the axioms `propext`, `Classical.choice` and `Quot.sound` are used; finite 
 `decide +kernel` (no `native_decide`).
 
 **Provenance.** `OPL/` is a port of the needed files of
-[kyleglsn22-spec/open-problems-lab](https://github.com/kyleglsn22-spec/open-problems-lab/tree/83a444058b85a7d4d050e49a0946ce5313e2a298)
+[kyleglsn22-spec/open-problems-lab](https://github.com/kyleglsn22-spec/open-problems-lab/tree/fa83df50c70527883b79cb21c61b21b937702fdb)
 to Lean's module system and a newer Lean/Mathlib, with the formal-conjectures definitions copied
 into `OPL/Erdos757/Statement.lean`. The generator scripts for the decide tables and the
 hand-written notes live in that repository.
